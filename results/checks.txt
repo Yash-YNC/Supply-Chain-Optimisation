@@ -1,0 +1,14 @@
+PASS  Unique SKU / market / week
+PASS  Master integrity
+PASS  Nonnegative quantities
+PASS  156 complete consecutive weeks
+PASS  Training precedes evaluation and model selection precedes holdout
+PASS  One holdout prediction per SKU-week
+PASS  Orders uniquely identified and completed by cutoff
+PASS  Safety stock monotone across service targets
+PASS  All proposals cross reorder point or already above
+PASS  Complete unique lanes and consistent capacity
+PASS  All 48 optimisations feasible and no worse than greedy
+PASS  Dispatch by SKU reconciles to forecast
+PASS  Base routes reconcile with dispatch detail
+PASS  LP beats or ties all 720 tested fixed market orders
